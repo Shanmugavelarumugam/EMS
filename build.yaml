@@ -1,0 +1,8 @@
+# Injectable configuration
+# Generates dependency injection code
+
+# Run this command to generate DI code:
+# flutter pub run build_runner build --delete-conflicting-outputs
+
+# For watch mode (auto-regenerate on changes):
+# flutter pub run build_runner watch --delete-conflicting-outputs
